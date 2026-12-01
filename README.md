@@ -8,6 +8,7 @@ A real-time air quality monitoring web app built with Python and Streamlit.
 - 7 day PM2.5 forecast trend graph
 - Health recommendations based on AQI levels
 - Super helpful
+- added line in b1
 - City comparison verdict
 
 ## Live Demo
